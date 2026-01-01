@@ -1,0 +1,106 @@
+.khaled{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+
+.khaled1{
+  position: relative;
+  padding: 6rem;
+  border: 2px solid #3b82f6;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.btn-khaled{
+  border-radius: 9px;
+  animation: move 1s ease-in-out infinite alternate;
+  margin-top: 3rem;
+    padding: 12px 28px;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  background: linear-gradient(
+    90deg,
+    #b213be,
+    #3b82f6,
+    #18f976,
+    #2563eb
+  );
+  background-size: 300% 100%;
+  transition: 0.3s ease;
+}
+
+
+
+
+
+.btn-khaled:hover {
+  animation: gradientMove 1.8s linear infinite alternate;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+
+@keyframes move{
+  from{
+    transform: translateY(-3px);
+  }
+  to{
+    transform: translateY(3px);
+  }
+}
+.khaled1:hover{
+  box-shadow: 
+    0 15px 40px rgba(59,130,246,0.4),
+    inset 0 0 0 1px rgba(255,255,255,0.08);
+  transform: translateY(-8px) scale(1.04);
+}
+.khaled1 h3{
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
+
+.khaled1 ul{
+  line-height: 1.8;
+  word-spacing: normal;
+}
+
+.khaled1 li{
+  display: flex;
+  align-items: center;
+}
+.khaled1::before{
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    120deg,
+    transparent 20%,
+    rgba(59,130,246,0.15),
+    rgba(24,249,118,0.15),
+    transparent 80%
+  );
+  transform: translateX(-100%);
+  transition: 0.8s ease;
+}
+
+.khaled1:hover::before{
+  transform: translateX(100%);
+}
+.w-10 h-10 mr-3{
+    width: 50px;
+}
+#iim{
+    width: 50px;
+    position: relative;
+    bottom: 10px;
+}
